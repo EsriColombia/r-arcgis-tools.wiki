@@ -1,11 +1,4 @@
-# R Arcgis Bridge Demos Colombia
-
-
-Este repositorio contiene demostraciones de uso del paquete r-arcgis-bridge. Todos los demos y datos están regionalizados a Colombia.
-
-## Herramientas
-
-### Secop Explorer
+# Secop Explorer
 
 Esta herramienta sirve para explorar datos abiertos del portal datos.gov.co, con y hacer estadísticas por departamento. 
 
