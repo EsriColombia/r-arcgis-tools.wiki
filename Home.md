@@ -13,7 +13,7 @@ Requisitos:
 
 - Arcgis Pro 2 o superior. 
 
-- [r-arcgis-bridge] (https://learn.arcgis.com/es/projects/analyze-crime-using-statistics-and-the-r-arcgis-bridge/lessons/install-the-r-arcgis-bridge-and-start-statistical-analysis.htm)
+- [r-arcgis-bridge](https://learn.arcgis.com/es/projects/analyze-crime-using-statistics-and-the-r-arcgis-bridge/lessons/install-the-r-arcgis-bridge-and-start-statistical-analysis.htm)
 
 
 
