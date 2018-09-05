@@ -1,6 +1,6 @@
 # Secop Explorer
 
-Esta herramienta sirve para explorar datos abiertos del portal datos.gov.co, con y hacer estadísticas por departamento. 
+Esta herramienta sirve para explorar el dataset de [SECOP](https://www.datos.gov.co/Gastos-Gubernamentales/SECOP-I/nuxh-53y2) que se encuentra en el portal de [datos abiertos](datos.gov.co), con el fin de hacer hacer estadísticas por departamento y municipio. 
 
 ### Instrucciones de instalacion:
 
