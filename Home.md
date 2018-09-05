@@ -1,6 +1,5 @@
 # R Arcgis Bridge Demos Colombia
 
-
 Este repositorio contiene demostraciones de uso del paquete r-arcgis-bridge. Todos los demos y datos están regionalizados a Colombia.
 
 
