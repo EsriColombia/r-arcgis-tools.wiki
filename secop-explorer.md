@@ -11,6 +11,7 @@ cd c:\
 mkir esri
 cd esri
 git clone https://github.com/EsriColombia/r-arcgis-tools.git
+cd r-arcgis-tools
 unzip colombia.gdb.zip
 
 ```
