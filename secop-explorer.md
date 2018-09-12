@@ -10,7 +10,7 @@ Esta herramienta sirve para explorar el dataset de [SECOP](https://www.datos.gov
 cd c:\
 mkir esri
 cd esri
-git clone https://github.com/esrico-consultoria/r-arcgis-bridge-col-demo.git
+git clone https://github.com/EsriColombia/r-arcgis-tools.git
 unzip colombia.gdb.zip
 
 ```
